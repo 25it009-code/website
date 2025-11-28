@@ -1,0 +1,61 @@
+/* Basic Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+}
+
+/* Header */
+header {
+    background-color: #2b8a3e;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #1f5f2a;
+}
+nav ul {
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    text-align: center;
+}
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #4caf50;
+    color: white;
+    padding: 60px;
+    text-align: center;
+}
+
+/* About Section */
+.about, .members {
+    background: white;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #1f5f2a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
